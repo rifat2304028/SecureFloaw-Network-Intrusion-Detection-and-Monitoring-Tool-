@@ -3,7 +3,7 @@ Dept. of Cyber Security Engineering, University of Frontier Technology, Banglade
 
 Python (Scapy, Flask, SQLite, Pandas) + HTML/CSS/JS dashboard.
 
-## Setup (Windows, D: drive friendly)
+## Setup 
 ```
 python -m venv venv
 venv\Scripts\activate
